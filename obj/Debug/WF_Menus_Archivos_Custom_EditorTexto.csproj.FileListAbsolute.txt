@@ -1,0 +1,14 @@
+J:\2DAM\Interfaces\Interfaces\WF_Menus_Archivos_Custom_EditorTexto\bin\Debug\WF_Menus1.exe.config
+J:\2DAM\Interfaces\Interfaces\WF_Menus_Archivos_Custom_EditorTexto\bin\Debug\WF_Menus1.exe
+J:\2DAM\Interfaces\Interfaces\WF_Menus_Archivos_Custom_EditorTexto\bin\Debug\WF_Menus1.pdb
+J:\2DAM\Interfaces\Interfaces\WF_Menus_Archivos_Custom_EditorTexto\obj\Debug\WF_Menus_Archivos_Custom_EditorTexto.csproj.AssemblyReference.cache
+J:\2DAM\Interfaces\Interfaces\WF_Menus_Archivos_Custom_EditorTexto\obj\Debug\WF_Menus1.exe.config
+J:\2DAM\Interfaces\Interfaces\WF_Menus_Archivos_Custom_EditorTexto\obj\Debug\WF_Menus1.Form1.resources
+J:\2DAM\Interfaces\Interfaces\WF_Menus_Archivos_Custom_EditorTexto\obj\Debug\WF_Menus1.Form2.resources
+J:\2DAM\Interfaces\Interfaces\WF_Menus_Archivos_Custom_EditorTexto\obj\Debug\WF_Menus1.FormAyudaTexto.resources
+J:\2DAM\Interfaces\Interfaces\WF_Menus_Archivos_Custom_EditorTexto\obj\Debug\WF_Menus1.FormCambiarTamaño.resources
+J:\2DAM\Interfaces\Interfaces\WF_Menus_Archivos_Custom_EditorTexto\obj\Debug\WF_Menus1.Properties.Resources.resources
+J:\2DAM\Interfaces\Interfaces\WF_Menus_Archivos_Custom_EditorTexto\obj\Debug\WF_Menus_Archivos_Custom_EditorTexto.csproj.GenerateResource.cache
+J:\2DAM\Interfaces\Interfaces\WF_Menus_Archivos_Custom_EditorTexto\obj\Debug\WF_Menus_Archivos_Custom_EditorTexto.csproj.CoreCompileInputs.cache
+J:\2DAM\Interfaces\Interfaces\WF_Menus_Archivos_Custom_EditorTexto\obj\Debug\WF_Menus1.exe
+J:\2DAM\Interfaces\Interfaces\WF_Menus_Archivos_Custom_EditorTexto\obj\Debug\WF_Menus1.pdb
