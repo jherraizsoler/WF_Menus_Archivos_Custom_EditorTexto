@@ -1,7 +1,16 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "J:\\2DAM\\Interfaces\\Interfaces\\WF_Menus_Archivos_Custom_EditorTexto\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0F4B8D77-38B2-411B-AC23-7D7E47DA2411}|WF_Menus_Archivos_Custom_EditorTexto.csproj|j:\\2dam\\interfaces\\interfaces\\wf_menus_archivos_custom_editortexto\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F4B8D77-38B2-411B-AC23-7D7E47DA2411}|WF_Menus_Archivos_Custom_EditorTexto.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F4B8D77-38B2-411B-AC23-7D7E47DA2411}|WF_Menus_Archivos_Custom_EditorTexto.csproj|j:\\2dam\\interfaces\\interfaces\\wf_menus_archivos_custom_editortexto\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0F4B8D77-38B2-411B-AC23-7D7E47DA2411}|WF_Menus_Archivos_Custom_EditorTexto.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,7 +18,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 358,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -26,6 +35,31 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "J:\\2DAM\\Interfaces\\Interfaces\\WF_Menus_Archivos_Custom_EditorTexto\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "J:\\2DAM\\Interfaces\\Interfaces\\WF_Menus_Archivos_Custom_EditorTexto\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAKAAAAAAAAAAAAAwwLwAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T12:04:44.349Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "J:\\2DAM\\Interfaces\\Interfaces\\WF_Menus_Archivos_Custom_EditorTexto\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "J:\\2DAM\\Interfaces\\Interfaces\\WF_Menus_Archivos_Custom_EditorTexto\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T12:04:38.358Z",
+              "EditorCaption": " [Dise\u00F1o]"
             }
           ]
         }
