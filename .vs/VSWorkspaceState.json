@@ -1,6 +1,9 @@
 {
   "ExpandedNodes": [
-    ""
+    "",
+    "\\bin\\Debug",
+    "\\bin\\Release",
+    "\\Properties"
   ],
   "SelectedNode": "\\WF_Menus_Archivos_Custom_EditorTexto.sln",
   "PreviewInSolutionExplorer": false
